@@ -1,17 +1,30 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/ODYSSEAS%20ANASTOPOULOS.dark.svg">
-    <b><strong>Odysseas Anastopoulos</strong></b>
+    <img src="https://ascii.rest/banner/ODYSSEAS%20ANASTOPOULOS.svg" alt="Odysseas Anastopoulos" width="100%" />
   </picture>
   <p>Young developer building software, exploring practical AI, and learning through projects.</p>
   <p><sub>DEVELOPER &nbsp;·&nbsp; BUILDER &nbsp;·&nbsp; VIBE CODER</sub></p>
 </div>
 
 <p align="center">
+  <a href="https://ascii.rest/scramble/">
+    <img src="https://ascii.rest/svg/scramble.svg" alt="Odysseas Anastopoulos" width="320" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://ascii.rest/tux/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/svg/tux.dark.svg">
       <img src="https://ascii.rest/svg/tux.svg" width="160" alt="Animated ASCII Tux" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://ascii.rest/arch-linux/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/svg/arch-linux.dark.svg">
+      <img src="https://ascii.rest/svg/arch-linux.svg" width="160" alt="Animated ASCII Arch Linux logo" />
     </picture>
   </a>
 </p>
