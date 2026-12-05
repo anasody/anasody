@@ -16,8 +16,6 @@
   </a>
 </p>
 
-<h2>Tools</h2>
-
 <p>
   <img src="https://img.shields.io/badge/Linux-0B0B0E?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/Python-0B0B0E?style=flat-square&logo=python&logoColor=white" alt="Python" />
