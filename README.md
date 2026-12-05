@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/ODYSSEAS%20ANASTOPOULOS.dark.svg">
-    <p>Odysseas Anastopoulos</p>
+    <b>Odysseas Anastopoulos</b>
   </picture>
   <p>Young developer building software, exploring practical AI, and learning through projects.</p>
   <p><sub>DEVELOPER &nbsp;·&nbsp; BUILDER &nbsp;·&nbsp; VIBE CODER</sub></p>
