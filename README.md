@@ -2,14 +2,14 @@
   <p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/ODYSSEAS.dark.svg?color=ffffff&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m">
-      <img src="https://ascii.rest/banner/ODYSSEAS.svg?color=000000&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m" alt="Odysseas" />
+      <img src="https://ascii.rest/banner/ODYSSEAS.svg?color=000000&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m" width="280" alt="Odysseas" />
     </picture>
   </p>
 
   <p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/ANASTOPOULOS.dark.svg?color=ffffff&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m">
-      <img src="https://ascii.rest/banner/ANASTOPOULOS.svg?color=000000&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m" alt="Anastopoulos" />
+      <img src="https://ascii.rest/banner/ANASTOPOULOS.svg?color=000000&amp;effect=glint&amp;speed=slow&amp;font=slim&amp;shadow=rounded&amp;size=m" width="420" alt="Anastopoulos" />
     </picture>
   </p>
 
@@ -21,7 +21,7 @@
   <a href="https://ascii.rest/tux/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/svg/tux.dark.svg">
-      <img src="https://ascii.rest/svg/tux.svg" width="96" alt="Animated ASCII Tux" />
+      <img src="https://ascii.rest/svg/tux.svg" width="144" alt="Animated ASCII Tux" />
     </picture>
   </a>
 </p>
