@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Linux-0B0B0E?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/Python-0B0B0E?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Qt%20%2F%20QML-0B0B0E?style=flat-square&logo=qt&logoColor=white" alt="Qt and QML" />
