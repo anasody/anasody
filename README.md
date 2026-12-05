@@ -4,7 +4,7 @@
     <p>Odysseas Anastopoulos</p>
   </picture>
   <p>Young developer building software, exploring practical AI, and learning through projects.</p>
-  <p><sub>DEVELOPER &nbsp;·&nbsp; BUILDER &nbsp;·&nbsp; AI TINKERER</sub></p>
+  <p><sub>DEVELOPER &nbsp;·&nbsp; BUILDER &nbsp;·&nbsp; VIBE CODER</sub></p>
 </div>
 
 <p align="center">
